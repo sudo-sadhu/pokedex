@@ -12,6 +12,8 @@
   overflow: hidden;
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
+  content-visibility: auto;
+  contain-intrinsic-size: 250px;
 }
 
 .pokemon-card:hover {
